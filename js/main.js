@@ -94,6 +94,17 @@
       poster.className = 'video-poster';
       poster.setAttribute('aria-label', 'Play video: ' + title);
 
+      // Local still of the clip, so the page shows something before YouTube loads.
+      var still = frame.getAttribute('data-video-poster');
+      if (still) {
+        var pic = document.createElement('img');
+        pic.src = still;
+        pic.alt = '';
+        pic.loading = 'lazy';
+        poster.classList.add('has-still');
+        poster.appendChild(pic);
+      }
+
       var mark = document.createElement('span');
       mark.className = 'play-mark';
       poster.appendChild(mark);

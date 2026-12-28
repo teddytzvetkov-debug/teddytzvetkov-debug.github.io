@@ -4,9 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-copy="index.title">Teodor Tzvetkov - Civil Engineering Portfolio</title>
-<meta data-copy-content="index.description" name="description" content="Civil engineering student at Kennesaw State University working on structural design, mechanical estimating, and lower-carbon concrete. Published researcher, LEED Green Associate, Autodesk Certified User.">
+<meta data-copy-content="index.description" name="description" content="Civil engineering student transferring to Georgia Tech, working on structural engineering, structural dynamics research, and lower-carbon concrete. Published researcher, LEED Green Associate, Autodesk Certified User.">
 <meta name="author" content="Teodor Tzvetkov">
 <link rel="preload" href="fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://teddytzvetkov-debug.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://teddytzvetkov-debug.github.io/">
+<meta data-copy-content="index.title" property="og:title" content="Teodor Tzvetkov - Civil Engineering Portfolio">
+<meta data-copy-content="index.description" property="og:description" content="Civil engineering student transferring to Georgia Tech, working on structural engineering, structural dynamics research, and lower-carbon concrete. Published researcher, LEED Green Associate, Autodesk Certified User.">
+<meta property="og:image" content="https://teddytzvetkov-debug.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
@@ -15,7 +25,7 @@
 
 <nav class="site-nav" aria-label="Primary">
   <div class="nav-pill">
-    <a data-copy="chrome.nav.work" class="nav-link" href="index.html" aria-current="page">Projects</a>
+    <a data-copy="chrome.nav.work" class="nav-link" href="index.html" aria-current="page">Work</a>
     <a data-copy="chrome.nav.about" class="nav-link" href="about.html">About</a>
     <a data-copy="chrome.nav.contact" class="btn" href="mailto:teddytzvetkov@gmail.com">Contact</a>
   </div>
@@ -25,15 +35,13 @@
   <div class="wrap">
 
     <header class="hero">
-      <img data-copy-alt="index.intro.alt1" class="hero-portrait" src="assets/portrait.jpg" width="92" height="92"
-           alt="Teodor Tzvetkov" fetchpriority="high">
-
+      <div>
       <h1 data-copy="index.h1" class="display">Civil engineering student working on structural design and sustainable materials</h1>
 
       <div class="hero-bio">
-        <p data-copy="index.intro.body1">B.S. Civil Engineering, structural concentration, at Kennesaw State University. 4.0 GPA, graduating May 2028.</p>
-        <p data-copy="index.intro.body2">Engineering intern at LA Heating &amp; Air, reading building plans and conducting quantity takeoffs for bid packages. Previously a structural intern at GG Solutions.</p>
-        <p data-copy="index.intro.body3">Published undergraduate researcher on ultra-high-volume fly ash concrete. LEED Green Associate and Autodesk Certified User.</p>
+        <p data-copy="index.intro.body1">B.S. Civil Engineering, structural concentration. 4.0 GPA at Kennesaw State University, transferring to Georgia Tech in Spring 2027 and graduating May 2029.</p>
+        <p data-copy="index.intro.body2">Engineering intern at SDL Structural Engineers, checking structural models and shop drawings. Previously an engineering intern at LA Heating &amp; Air and a structural intern at GG Solutions.</p>
+        <p data-copy="index.intro.body3">Published undergraduate researcher on ultra-high-volume fly ash concrete, with shake table research on fluid viscous dampers. LEED Green Associate and Autodesk Certified User.</p>
       </div>
 
       <div class="btn-row">
@@ -41,74 +49,171 @@
         <a data-copy="index.intro.btn1" class="btn btn-quiet" href="Teodor_Tzvetkov_Portfolio.pdf">Portfolio PDF</a>
         <a data-copy="index.intro.btn2" class="btn btn-quiet" href="Teodor_Tzvetkov_Resume.pdf" target="_blank" rel="noopener">Resume</a>
       </div>
+      </div>
+      <img data-copy-alt="index.intro.alt1" class="hero-photo" src="assets/headshot.jpg" width="480" height="600"
+           alt="Teodor Tzvetkov" fetchpriority="high">
     </header>
 
-    <section class="section" aria-labelledby="work-heading">
-      <h2 data-copy="index.clickAProjectToSeeTheWork.heading" class="section-title" id="work-heading">Click a picture to learn more!</h2>
+    <section class="section work-group" id="experience" aria-labelledby="experience-heading">
+      <div class="work-head">
+        <h2 data-copy="index.groups.experience" class="section-title" id="experience-heading">Experience</h2>
+        <p data-copy="index.groups.hint" class="work-hint">Click a picture to learn more!</p>
+      </div>
 
       <div class="project-grid">
 
-        <a class="project-card" href="projects/pylon-sign.html" data-reveal>
-          <img data-copy-alt="index.clickAProjectToSeeTheWork.alt2" class="project-thumb project-thumb--fit" src="assets/sheets/pylon-c101-thumb.png"
-               srcset="assets/sheets/pylon-c101-thumb.png 800w, assets/sheets/pylon-c101.png 2000w"
-               sizes="(max-width: 760px) calc(100vw - 48px), 464px"
-               width="800" height="533" loading="lazy"
-               alt="Front and side elevation sheet of the pylon sign, with dimension chains and the concrete base">
-          <div class="project-meta">
-            <h3 data-copy="index.clickAProjectToSeeTheWork.commercialPylonSign" class="project-title">Commercial Pylon Sign</h3>
-            <span data-copy="index.clickAProjectToSeeTheWork.year1" class="project-year">2026</span>
+        <a class="project-card" href="projects/sdl-structural.html" data-reveal>
+          <div class="project-thumb-wrap">
+            <img data-copy-alt="index.cards.sdl.alt" class="project-thumb project-thumb--whole" src="assets/covers/sdl-800.jpg"
+                 srcset="assets/covers/sdl-800.jpg 800w, assets/covers/sdl.jpg 1200w"
+                 sizes="(max-width: 760px) calc(100vw - 48px), 360px"
+                 width="1600" height="1200" loading="lazy"
+                 alt="Three-dimensional SAP2000 model of a 40-story building, with every floor and the supports at the base">
           </div>
-        </a>
-
-        <a class="project-card" href="projects/fly-ash-concrete.html" data-reveal>
-          <img data-copy-alt="index.clickAProjectToSeeTheWork.alt3" class="project-thumb" src="assets/research/test-compression.png"
-               width="553" height="733" loading="lazy"
-               alt="A concrete cylinder cracked under load in the compression testing machine">
           <div class="project-meta">
-            <h3 data-copy="index.clickAProjectToSeeTheWork.ultraHighVolumeFlyAshC" class="project-title">Ultra-High-Volume Fly Ash Concrete</h3>
-            <span data-copy="index.clickAProjectToSeeTheWork.year2" class="project-year">2026</span>
+            <span data-copy="index.cards.sdl.dates" class="project-year">September 2026 - present</span>
+            <h3 data-copy="index.cards.sdl.title" class="project-title">Structural Internship, SDL</h3>
+            <p data-copy="index.cards.sdl.summary" class="project-summary">Model checks in SAP2000, a bracing design tool, drawing revisions and shop drawing review for a stadium, an arena and a bridge. Pictured: a 40-story model from my SAP2000 course.</p>
           </div>
         </a>
 
         <a class="project-card" href="projects/la-hvac.html" data-reveal>
-          <img data-copy-alt="index.clickAProjectToSeeTheWork.alt4" class="project-thumb project-thumb--fit" src="assets/takeoffs/takeoff-piping.png"
-               width="1326" height="678" loading="lazy"
-               alt="Bluebeam piping takeoff with color-coded hydronic piping traced across a school floor plan">
+          <div class="project-thumb-wrap">
+            <img data-copy-alt="index.cards.laHvac.alt" class="project-thumb" src="assets/covers/la-hvac-800.jpg"
+                 srcset="assets/covers/la-hvac-800.jpg 800w, assets/covers/la-hvac.jpg 1200w"
+                 sizes="(max-width: 760px) calc(100vw - 48px), 360px"
+                 width="1600" height="1200" loading="lazy"
+                 alt="Close view of a color coded piping takeoff over a school floor plan">
+          </div>
           <div class="project-meta">
-            <h3 data-copy="index.clickAProjectToSeeTheWork.mechanicalEstimating" class="project-title">Mechanical Estimating</h3>
-            <span data-copy="index.clickAProjectToSeeTheWork.year3" class="project-year">2026</span>
+            <span data-copy="index.cards.laHvac.dates" class="project-year">May - September 2026</span>
+            <h3 data-copy="index.cards.laHvac.title" class="project-title">Mechanical Estimating, LA Heating &amp; Air</h3>
+            <p data-copy-html="index.cards.laHvac.summary" class="project-summary">Mechanical takeoffs for more than ten <span class="nowrap">K-12</span> schools.</p>
           </div>
         </a>
 
         <a class="project-card" href="projects/gg-solutions.html" data-reveal>
-          <img data-copy-alt="index.clickAProjectToSeeTheWork.alt5" class="project-thumb" src="assets/photos/gg-2920.jpg"
-               width="1200" height="1600" loading="lazy"
-               alt="Crew floating and finishing freshly poured concrete on site">
+          <div class="project-thumb-wrap">
+            <img data-copy-alt="index.cards.gg.alt" class="project-thumb" src="assets/covers/gg-solutions-800.jpg"
+                 srcset="assets/covers/gg-solutions-800.jpg 800w, assets/covers/gg-solutions.jpg 1600w"
+                 sizes="(max-width: 760px) calc(100vw - 48px), 360px"
+                 width="1600" height="1200" loading="lazy"
+                 alt="Teodor Tzvetkov crouched on a rebar mat, connecting a pipe at the edge of the formwork">
+          </div>
           <div class="project-meta">
-            <h3 data-copy="index.clickAProjectToSeeTheWork.structuralInternGgSolu" class="project-title">Structural Intern, GG Solutions</h3>
-            <span data-copy="index.clickAProjectToSeeTheWork.year4" class="project-year">2025</span>
+            <span data-copy="index.cards.gg.dates" class="project-year">January - May 2025</span>
+            <h3 data-copy="index.cards.gg.title" class="project-title">Structural Intern, GG Solutions</h3>
+            <p data-copy="index.cards.gg.summary" class="project-summary">On site with the concrete and framing crews.</p>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <section class="section work-group" id="research" aria-labelledby="research-heading">
+      <div class="work-head">
+        <h2 data-copy="index.groups.research" class="section-title" id="research-heading">Research</h2>
+      </div>
+
+      <div class="project-grid">
+
+        <a class="project-card" href="projects/shake-table.html" data-reveal>
+          <div class="project-thumb-wrap">
+            <img data-copy-alt="index.cards.shakeTable.alt" class="project-thumb" src="assets/covers/shake-table-800.jpg"
+                 srcset="assets/covers/shake-table-800.jpg 800w, assets/covers/shake-table.jpg 1600w"
+                 sizes="(max-width: 760px) calc(100vw - 48px), 360px"
+                 width="1600" height="1200" loading="lazy"
+                 alt="Three-story steel frame with black dampers in gray diagonal braces, clamped to the shake table">
+          </div>
+          <div class="project-meta">
+            <span data-copy="index.cards.shakeTable.dates" class="project-year">September - December 2026</span>
+            <h3 data-copy="index.cards.shakeTable.title" class="project-title">Shake Table Testing</h3>
+            <p data-copy="index.cards.shakeTable.summary" class="project-summary">I tested a three-story frame with and without dampers, and found out why the results were not what we expected. Includes the full report and a 3D twin.</p>
+          </div>
+        </a>
+
+        <a class="project-card" href="projects/fly-ash-concrete.html" data-reveal>
+          <div class="project-thumb-wrap">
+            <img data-copy-alt="index.cards.flyAsh.alt" class="project-thumb" src="assets/covers/fly-ash-800.jpg"
+                 srcset="assets/covers/fly-ash-800.jpg 800w, assets/covers/fly-ash.jpg 1200w"
+                 sizes="(max-width: 760px) calc(100vw - 48px), 360px"
+                 width="1600" height="1200" loading="lazy"
+                 alt="Concrete cylinder that has failed in the compression testing machine, showing vertical splitting">
+          </div>
+          <div class="project-meta">
+            <span data-copy="index.cards.flyAsh.dates" class="project-year">August 2025 - May 2026</span>
+            <h3 data-copy="index.cards.flyAsh.title" class="project-title">Ultra-High-Volume Fly Ash Concrete</h3>
+            <p data-copy="index.cards.flyAsh.summary" class="project-summary">15 mixes and 135 cylinders. Published in Buildings.</p>
           </div>
         </a>
 
         <a class="project-card" href="projects/drainage-capstone.html" data-reveal>
-          <img data-copy-alt="index.clickAProjectToSeeTheWork.alt6" class="project-thumb" src="assets/capstone/finish-samples-all-four.jpg"
-               width="1200" height="1600" loading="lazy"
-               alt="Four concrete test slabs with different surface finishes laid out before drainage testing">
+          <div class="project-thumb-wrap">
+            <img data-copy-alt="index.cards.drainage.alt" class="project-thumb" src="assets/covers/drainage-800.jpg"
+                 srcset="assets/covers/drainage-800.jpg 800w, assets/covers/drainage.jpg 1600w"
+                 sizes="(max-width: 760px) calc(100vw - 48px), 360px"
+                 width="1600" height="1200" loading="lazy"
+                 alt="Four concrete test slabs with different finishes laid out in a row on a job site">
+          </div>
           <div class="project-meta">
-            <h3 data-copy="index.clickAProjectToSeeTheWork.concreteFinishesAndDra" class="project-title">Concrete Finishes and Drainage</h3>
-            <span data-copy="index.clickAProjectToSeeTheWork.year5" class="project-year">2025</span>
+            <span data-copy="index.cards.drainage.dates" class="project-year">January - May 2025</span>
+            <h3 data-copy="index.cards.drainage.title" class="project-title">Concrete Finishes and Drainage</h3>
+            <p data-copy-html="index.cards.drainage.summary" class="project-summary">Four finishes, twelve trials, and a <span class="nowrap">39-page</span> report.</p>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <section class="section work-group" id="projects" aria-labelledby="projects-heading">
+      <div class="work-head">
+        <h2 data-copy="index.groups.projects" class="section-title" id="projects-heading">Projects</h2>
+      </div>
+
+      <div class="project-grid">
+
+        <a class="project-card" href="projects/pylon-sign.html" data-reveal>
+          <div class="project-thumb-wrap">
+            <img data-copy-alt="index.cards.pylon.alt" class="project-thumb" src="assets/covers/pylon-sign-800.jpg"
+                 srcset="assets/covers/pylon-sign-800.jpg 800w, assets/covers/pylon-sign.jpg 1600w"
+                 sizes="(max-width: 760px) calc(100vw - 48px), 360px"
+                 width="1600" height="1200" loading="lazy"
+                 alt="Perspective and front elevation of the pylon sign in white lines on dark blue">
+          </div>
+          <div class="project-meta">
+            <span data-copy="index.cards.pylon.dates" class="project-year">July 2026</span>
+            <h3 data-copy="index.cards.pylon.title" class="project-title">Commercial Pylon Sign</h3>
+            <p data-copy="index.cards.pylon.summary" class="project-summary">A seven-sheet AutoCAD set, used for permitting and construction.</p>
+          </div>
+        </a>
+
+        <a class="project-card" href="projects/bridge-build.html" data-reveal>
+          <div class="project-thumb-wrap">
+            <img data-copy-alt="index.cards.bridge.alt" class="project-thumb" src="assets/covers/bridge-800.jpg"
+                 srcset="assets/covers/bridge-800.jpg 800w, assets/covers/bridge.jpg 1600w"
+                 sizes="(max-width: 760px) calc(100vw - 48px), 360px"
+                 width="1600" height="1200" loading="lazy"
+                 alt="Teodor Tzvetkov holding a steel truss that has been bent into a V shape">
+          </div>
+          <div class="project-meta">
+            <span data-copy="index.cards.bridge.dates" class="project-year">September 2026</span>
+            <h3 data-copy="index.cards.bridge.title" class="project-title">Popsicle Stick and Steel Bridge</h3>
+            <p data-copy="index.cards.bridge.summary" class="project-summary">A popsicle stick bridge that held 101 pounds and won, and a matching part in steel.</p>
           </div>
         </a>
 
         <a class="project-card" href="projects/autocad-course.html" data-reveal>
-          <img data-copy-alt="index.clickAProjectToSeeTheWork.alt7" class="project-thumb project-thumb--fit" src="assets/sheets/autocad-course-plan-thumb.png"
-               srcset="assets/sheets/autocad-course-plan-thumb.png 800w, assets/sheets/autocad-course-plan.png 2000w"
-               sizes="(max-width: 760px) calc(100vw - 48px), 464px"
-               width="800" height="566" loading="lazy"
-               alt="Metric floor plan drawn in AutoCAD with externally referenced front elevation">
+          <div class="project-thumb-wrap">
+            <img data-copy-alt="index.cards.autocad.alt" class="project-thumb" src="assets/covers/autocad-800.jpg"
+                 srcset="assets/covers/autocad-800.jpg 800w, assets/covers/autocad.jpg 1600w"
+                 sizes="(max-width: 760px) calc(100vw - 48px), 360px"
+                 width="1600" height="1200" loading="lazy"
+                 alt="Front elevation of a house drawn in AutoCAD, with brick, stucco and blue glazing">
+          </div>
           <div class="project-meta">
-            <h3 data-copy="index.clickAProjectToSeeTheWork.autocadFloorPlanAndXre" class="project-title">AutoCAD Floor Plan and XREF Set</h3>
-            <span data-copy="index.clickAProjectToSeeTheWork.year6" class="project-year">2026</span>
+            <span data-copy="index.cards.autocad.dates" class="project-year">May - June 2026</span>
+            <h3 data-copy="index.cards.autocad.title" class="project-title">AutoCAD Floor Plan and XREF Set</h3>
+            <p data-copy="index.cards.autocad.summary" class="project-summary">A complete floor plan and elevation, drawn before my Autodesk certification.</p>
           </div>
         </a>
 

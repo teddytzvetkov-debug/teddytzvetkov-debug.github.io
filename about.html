@@ -4,7 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-copy="about.title">About - Teodor Tzvetkov</title>
-<meta data-copy-content="about.description" name="description" content="Civil engineering student at Kennesaw State University, structural concentration. Education, technical skills, certifications and involvement.">
+<meta data-copy-content="about.description" name="description" content="Civil engineering student transferring from Kennesaw State University to Georgia Tech. Education, technical skills, certifications and involvement.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://teddytzvetkov-debug.github.io/about.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://teddytzvetkov-debug.github.io/about.html">
+<meta data-copy-content="about.title" property="og:title" content="About - Teodor Tzvetkov">
+<meta data-copy-content="about.description" property="og:description" content="Civil engineering student transferring from Kennesaw State University to Georgia Tech. Education, technical skills, certifications and involvement.">
+<meta property="og:image" content="https://teddytzvetkov-debug.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
@@ -13,7 +24,7 @@
 
 <nav class="site-nav" aria-label="Primary">
   <div class="nav-pill">
-    <a data-copy="chrome.nav.work" class="nav-link" href="index.html">Projects</a>
+    <a data-copy="chrome.nav.work" class="nav-link" href="index.html">Work</a>
     <a data-copy="chrome.nav.about" class="nav-link" href="about.html" aria-current="page">About</a>
     <a data-copy="chrome.nav.contact" class="btn" href="mailto:teddytzvetkov@gmail.com">Contact</a>
   </div>
@@ -22,65 +33,161 @@
 <main id="main">
   <div class="wrap">
 
-    <header class="project-header">
-      <img data-copy-alt="about.intro.alt1" class="hero-portrait" src="assets/portrait.jpg" width="92" height="92" alt="Teodor Tzvetkov">
-      <h1 data-copy="about.h1" class="display">About</h1>
-      <p data-copy="about.intro.body1" class="body-text measure">I am a civil engineering student at Kennesaw State University with a structural concentration. My work so far has run from drafting a sheet set a contractor built from, to estimating mechanical packages, to a published study on durable and eco-efficient concrete.</p>
+    <header class="project-header about-header">
+      <div>
+        <h1 data-copy="about.h1" class="display">About</h1>
+        <p data-copy="about.intro.body1" class="about-lede">I am a civil engineering student transferring from Kennesaw State University to Georgia Tech in Spring 2027.</p>
+        <p data-copy-html="about.intro.body2" class="body-text">So far, I have drawn a sheet set that a contractor built from, checked structural models and shop drawings, and co-authored a published study on durable and <span class="nowrap">eco-efficient</span> concrete.</p>
+        <div class="btn-row">
+          <a data-copy="about.intro.btn1" class="btn" href="Teodor_Tzvetkov_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a data-copy="about.intro.btn2" class="btn btn-quiet" href="Teodor_Tzvetkov_Portfolio.pdf">Portfolio PDF</a>
+        </div>
+      </div>
+      <img data-copy-alt="about.intro.alt1" class="about-photo" src="assets/photos/about-site.jpg" width="800" height="1000" fetchpriority="high" alt="Teodor Tzvetkov in a hard hat, safety glasses and a high-visibility vest on a construction site">
     </header>
 
     <section class="block" data-reveal>
       <h2 data-copy="about.education.heading" class="section-title">Education</h2>
-      <p data-copy-html="about.education.block" class="body-text"><strong>Kennesaw State University</strong>, Kennesaw, GA<br> B.S. Civil Engineering, Structural Concentration<br> 4.0 GPA, expected May 2028</p>
-      <p data-copy="about.education.body2" class="body-text">Relevant coursework: Statics, Strength of Materials, Civil Design, Physics 2, Calculus 3.</p>
+      <ul class="entries">
+        <li class="entry">
+          <div class="entry-head">
+            <h3 data-copy="about.education.gt.name" class="entry-name">Georgia Institute of Technology</h3>
+            <span data-copy="about.education.gt.date" class="entry-date">Starting Spring 2027</span>
+          </div>
+          <p data-copy="about.education.gt.role" class="entry-role">B.S. Civil Engineering, Atlanta, GA</p>
+          <p data-copy="about.education.gt.text" class="entry-text">Expected graduation May 2029.</p>
+        </li>
+        <li class="entry">
+          <div class="entry-head">
+            <h3 data-copy="about.education.ksu.name" class="entry-name">Kennesaw State University</h3>
+            <span data-copy="about.education.ksu.date" class="entry-date">Aug 2025 - Dec 2026</span>
+          </div>
+          <p data-copy="about.education.ksu.role" class="entry-role">B.S. Civil Engineering, Structural Concentration, Kennesaw, GA</p>
+          <p data-copy="about.education.ksu.text" class="entry-text">4.0 GPA at Kennesaw State. Relevant coursework: Statics, Strength of Materials, Civil Design, Physics 2, Calculus 3.</p>
+        </li>
+      </ul>
     </section>
 
     <section class="block" data-reveal>
       <h2 data-copy="about.experience.heading" class="section-title">Experience</h2>
-      <p data-copy-html="about.experience.laHvac" class="body-text"><strong>LA Heating &amp; Air</strong>, Carnesville, GA. Engineering Intern, May 2026 to present. Building Plan reading, quantity takeoffs in Bluebeam Revu, vendor quote reconciliation and bid assembly.</p>
-      <p data-copy-html="about.experience.gg" class="body-text"><strong>GG Solutions</strong>, Kennesaw, GA. Structural Intern, January to May 2025. Building plan review, steel placement and alignment, foundation pour coordination.</p>
-      <p data-copy-html="about.experience.tzv" class="body-text"><strong>TZV Designs</strong>, independent CAD Designer. AutoCAD building plans for commercial work, used for permitting and construction.</p>
+      <ul class="entries">
+        <li class="entry">
+          <div class="entry-head">
+            <h3 data-copy="about.experience.sdl.name" class="entry-name">SDL Structural Engineers</h3>
+            <span data-copy="about.experience.sdl.date" class="entry-date">Sep 2026 - present</span>
+          </div>
+          <p data-copy="about.experience.sdl.role" class="entry-role">Engineering Intern, Atlanta, GA</p>
+          <p data-copy="about.experience.sdl.text" class="entry-text">Structural model checks in SAP2000, shop drawing review, and a stability bracing design tool.</p>
+          <a data-copy="about.experience.sdl.link" class="entry-link" href="projects/sdl-structural.html">See the work</a>
+        </li>
+        <li class="entry">
+          <div class="entry-head">
+            <h3 data-copy="about.experience.tzv.name" class="entry-name">TZV Designs</h3>
+            <span data-copy="about.experience.tzv.date" class="entry-date">July 2026</span>
+          </div>
+          <p data-copy="about.experience.tzv.role" class="entry-role">CAD Designer, independent</p>
+          <p data-copy="about.experience.tzv.text" class="entry-text">AutoCAD building plans for commercial work, used for permitting and construction.</p>
+          <a data-copy="about.experience.tzv.link" class="entry-link" href="projects/pylon-sign.html">See the work</a>
+        </li>
+        <li class="entry">
+          <div class="entry-head">
+            <h3 data-copy="about.experience.laHvac.name" class="entry-name">LA Heating &amp; Air</h3>
+            <span data-copy="about.experience.laHvac.date" class="entry-date">May - Sep 2026</span>
+          </div>
+          <p data-copy="about.experience.laHvac.role" class="entry-role">Engineering Intern, Carnesville, GA</p>
+          <p data-copy="about.experience.laHvac.text" class="entry-text">Building plan reading, quantity takeoffs in Bluebeam Revu, vendor quote reconciliation and bid assembly.</p>
+          <a data-copy="about.experience.laHvac.link" class="entry-link" href="projects/la-hvac.html">See the work</a>
+        </li>
+        <li class="entry">
+          <div class="entry-head">
+            <h3 data-copy="about.experience.gg.name" class="entry-name">GG Solutions</h3>
+            <span data-copy="about.experience.gg.date" class="entry-date">Jan - May 2025</span>
+          </div>
+          <p data-copy="about.experience.gg.role" class="entry-role">Structural Intern, Kennesaw, GA</p>
+          <p data-copy="about.experience.gg.text" class="entry-text">Building plan review, steel placement and alignment, foundation pour coordination.</p>
+          <a data-copy="about.experience.gg.link" class="entry-link" href="projects/gg-solutions.html">See the work</a>
+        </li>
+      </ul>
     </section>
 
     <section class="block" data-reveal>
       <h2 data-copy="about.publication.heading" class="section-title">Publication</h2>
       <p data-copy-html="publication.citation" class="body-text">Seo, Y.; Karim, M. A.; Tzvetkov, T.; Hardy, J. A Performance-Weighted Environmental Assessment of Ultra-High-Volume Fly Ash Substitution in Portland Cement Concrete. <em>Buildings</em> 2026, 16(12), 2454.</p>
-      <div class="btn-row" style="margin-top: 22px;">
-        <a data-copy="about.publication.btn1" class="btn" href="https://doi.org/10.3390/buildings16122454" target="_blank" rel="noopener">10.3390/buildings16122454</a>
+      <div class="btn-row">
+        <a data-copy="about.publication.btn1" class="btn" href="https://doi.org/10.3390/buildings16122454" target="_blank" rel="noopener">Read the paper</a>
       </div>
     </section>
 
     <section class="block" data-reveal>
       <h2 data-copy="about.software.heading" class="section-title">Software</h2>
-      <ul class="tag-row">
-        <li data-copy="about.software.tag1" class="tag">AutoCAD</li>
-        <li data-copy="about.software.tag2" class="tag">Bluebeam Revu</li>
-        <li data-copy="about.software.tag3" class="tag">OpenLCA</li>
-        <li data-copy="about.software.tag4" class="tag">Excel</li>
-        <li data-copy="about.software.tag5" class="tag">Word</li>
-        <li data-copy="about.software.tag6" class="tag">PowerPoint</li>
+      <ul class="rows">
+        <li class="row"><span data-copy="about.software.analysis.label" class="row-label">Analysis</span><span data-copy="about.software.analysis.text" class="row-text">SAP2000, RAM Elements, OpenLCA</span></li>
+        <li class="row"><span data-copy="about.software.drawing.label" class="row-label">Drawings and models</span><span data-copy="about.software.drawing.text" class="row-text">AutoCAD, Revit (in training), Bluebeam Revu, Trimble Connect</span></li>
+        <li class="row"><span data-copy="about.software.office.label" class="row-label">Office</span><span data-copy="about.software.office.text" class="row-text">Excel, Word, PowerPoint</span></li>
       </ul>
     </section>
 
     <section class="block" data-reveal>
       <h2 data-copy="about.certifications.heading" class="section-title">Certifications</h2>
-      <p data-copy="about.certifications.body3" class="body-text">Kimley-Horn Future Leaders Forum, August 2026. LEED Green Associate, April 2026. Autodesk Certified User for AutoCAD, June 2026.</p>
+      <ul class="entries entries--tight">
+        <li class="entry">
+          <div class="entry-head">
+            <h3 data-copy="about.certifications.flf.name" class="entry-name">Kimley-Horn Future Leaders Forum</h3>
+            <span data-copy="about.certifications.flf.date" class="entry-date">August 2026</span>
+          </div>
+        </li>
+        <li class="entry">
+          <div class="entry-head">
+            <h3 data-copy="about.certifications.acu.name" class="entry-name">Autodesk Certified User, AutoCAD</h3>
+            <span data-copy="about.certifications.acu.date" class="entry-date">June 2026</span>
+          </div>
+        </li>
+        <li class="entry">
+          <div class="entry-head">
+            <h3 data-copy="about.certifications.leed.name" class="entry-name">LEED Green Associate</h3>
+            <span data-copy="about.certifications.leed.date" class="entry-date">April 2026</span>
+          </div>
+        </li>
+      </ul>
     </section>
 
     <section class="block" data-reveal>
-      <h2 data-copy="about.involvement.heading" class="section-title">Involvement</h2>
-      <ul class="tag-row">
-        <li data-copy="about.involvement.tag7" class="tag">Sustainable Solutions, Lead Designer</li>
-        <li data-copy="about.involvement.tag8" class="tag">KSU Steel Bridge Team</li>
-        <li data-copy="about.involvement.tag9" class="tag">ASCE</li>
-        <li data-copy="about.involvement.tag10" class="tag">Undergraduate Research Club</li>
-        <li data-copy="about.involvement.tag11" class="tag">President's List</li>
+      <h2 data-copy="about.involvement.heading" class="section-title">Involvement and honors</h2>
+      <ul class="entries entries--tight">
+        <li class="entry">
+          <div class="entry-head">
+            <h3 data-copy="about.involvement.sustainable.name" class="entry-name">Sustainable Solutions</h3>
+            <span data-copy="about.involvement.sustainable.date" class="entry-date">Lead Designer</span>
+          </div>
+        </li>
+        <li class="entry">
+          <div class="entry-head">
+            <h3 data-copy="about.involvement.bridge.name" class="entry-name">KSU Steel Bridge Team</h3>
+            <span data-copy="about.involvement.bridge.date" class="entry-date">Lead Design Group</span>
+          </div>
+        </li>
+        <li class="entry">
+          <div class="entry-head">
+            <h3 data-copy="about.involvement.asce.name" class="entry-name">ASCE</h3>
+          </div>
+        </li>
+        <li class="entry">
+          <div class="entry-head">
+            <h3 data-copy="about.involvement.club.name" class="entry-name">Undergraduate Research Club</h3>
+          </div>
+        </li>
+        <li class="entry">
+          <div class="entry-head">
+            <h3 data-copy="about.involvement.list.name" class="entry-name">President's List</h3>
+          </div>
+        </li>
       </ul>
     </section>
 
     <section class="block" data-reveal>
       <h2 data-copy="about.getInTouch.heading" class="section-title">Get in touch</h2>
       <p data-copy="about.getInTouch.body4" class="body-text">Kennesaw, GA. Open to internship and co-op conversations in structural design and construction.</p>
-      <div class="btn-row" style="margin-top: 26px;">
+      <div class="btn-row">
         <a data-copy="about.getInTouch.btn2" class="btn" href="mailto:teddytzvetkov@gmail.com">teddytzvetkov@gmail.com</a>
         <a data-copy="chrome.footer.linkedin" class="btn btn-quiet" href="https://www.linkedin.com/in/teodor-tzvetkov-3412613a5" target="_blank" rel="noopener">LinkedIn</a>
       </div>
@@ -93,7 +200,7 @@
   <div class="wrap footer-row">
     <p data-copy="chrome.footer.copyright">Teodor Tzvetkov, 2026</p>
     <div class="footer-links">
-      <a data-copy="chrome.nav.work" href="index.html">Projects</a>
+      <a data-copy="chrome.nav.work" href="index.html">Work</a>
       <a data-copy="chrome.footer.email" href="mailto:teddytzvetkov@gmail.com">Email</a>
       <a data-copy="chrome.footer.linkedin" href="https://www.linkedin.com/in/teodor-tzvetkov-3412613a5" target="_blank" rel="noopener">LinkedIn</a>
     </div>
