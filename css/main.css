@@ -307,26 +307,22 @@ h1, h2, h3 {
 
 /* ---------- Hero ---------- */
 
-.hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 280px;
-  gap: 32px 72px;
-  align-items: start;
-  padding-block: 72px 84px;
-}
+.hero { padding-block: 40px 56px; text-align: center; }
 
-.hero-photo {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 5;
+.hero-portrait {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
   object-fit: cover;
-  border-radius: var(--r-media);
+  margin: 0 auto 28px;
+  border: 1px solid var(--hairline-soft);
 }
 
-.hero .display { margin-bottom: 26px; }
+.hero .display { margin-inline: auto; margin-bottom: 22px; }
+.hero .btn-row { justify-content: center; }
 
-.hero-bio { max-width: var(--measure); margin-bottom: 30px; }
-.hero-bio p { color: var(--ink-muted); margin: 0 0 12px; line-height: 1.65; text-wrap: pretty; }
+.hero-bio { max-width: var(--measure-wide); margin: 0 auto 26px; }
+.hero-bio p { color: var(--ink-muted); margin: 0 0 12px; text-wrap: pretty; }
 .hero-bio p:last-child { margin-bottom: 0; }
 
 /* ---------- Project grid ----------
@@ -915,7 +911,6 @@ nav.block {
 /* ---------- Responsive ---------- */
 
 @media (max-width: 900px) {
-  .hero { grid-template-columns: minmax(0, 1fr) 200px; gap: 28px 36px; padding-block: 48px 60px; }
   .project-header { padding-block: 44px 24px; }
   .project-header--cover { grid-template-columns: 1fr; }
   .block { display: block; padding-block: 44px; }
@@ -924,8 +919,6 @@ nav.block {
 }
 
 @media (max-width: 760px) {
-  .hero { grid-template-columns: 1fr; padding-block: 36px 52px; }
-  .hero-photo { width: 132px; aspect-ratio: 1; order: -1; }
   .project-grid { display: block; margin-top: 24px; }
   .project-card + .project-card { margin-top: 44px; }
   .timeline li { grid-template-columns: 1fr; gap: 4px; }
