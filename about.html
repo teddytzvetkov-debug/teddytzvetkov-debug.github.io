@@ -26,7 +26,7 @@
   <div class="nav-pill">
     <a data-copy="chrome.nav.work" class="nav-link" href="index.html">Work</a>
     <a data-copy="chrome.nav.about" class="nav-link" href="about.html" aria-current="page">About</a>
-    <a data-copy="chrome.nav.contact" class="btn" href="mailto:teddytzvetkov@gmail.com">Contact</a>
+    <a data-copy="chrome.nav.contact" class="btn" href="#contact">Contact</a>
   </div>
 </nav>
 
@@ -184,11 +184,12 @@
       </ul>
     </section>
 
-    <section class="block" data-reveal>
-      <h2 data-copy="about.getInTouch.heading" class="section-title">Get in touch</h2>
+    <section class="block" id="contact" aria-labelledby="contact-heading">
+      <h2 data-copy="about.getInTouch.heading" class="section-title" id="contact-heading">Get in touch</h2>
       <p data-copy="about.getInTouch.body4" class="body-text">Kennesaw, GA. Open to internship and co-op conversations in structural design and construction.</p>
       <div class="btn-row">
         <a data-copy="about.getInTouch.btn2" class="btn" href="mailto:teddytzvetkov@gmail.com">teddytzvetkov@gmail.com</a>
+        <button data-copy="about.getInTouch.copyButton" class="btn btn-quiet" type="button" data-email="teddytzvetkov@gmail.com" hidden>Copy email</button>
         <a data-copy="chrome.footer.linkedin" class="btn btn-quiet" href="https://www.linkedin.com/in/teodor-tzvetkov-3412613a5" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </section>
@@ -201,7 +202,7 @@
     <p data-copy="chrome.footer.copyright">Teodor Tzvetkov, 2026</p>
     <div class="footer-links">
       <a data-copy="chrome.nav.work" href="index.html">Work</a>
-      <a data-copy="chrome.footer.email" href="mailto:teddytzvetkov@gmail.com">Email</a>
+      <a data-copy="chrome.footer.email" href="#contact">Email</a>
       <a data-copy="chrome.footer.linkedin" href="https://www.linkedin.com/in/teodor-tzvetkov-3412613a5" target="_blank" rel="noopener">LinkedIn</a>
     </div>
   </div>

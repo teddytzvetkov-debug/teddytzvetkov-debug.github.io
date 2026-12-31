@@ -291,6 +291,10 @@ h1, h2, h3 {
 .btn:hover { opacity: 0.88; }
 .btn:active { transform: scale(0.98); }
 
+/* Buttons do not inherit the page font, and [hidden] loses to display: inline-flex. */
+button.btn { font-family: inherit; cursor: pointer; }
+.btn[hidden] { display: none; }
+
 .btn-quiet {
   background: transparent;
   color: var(--ink);
@@ -373,6 +377,7 @@ h1, h2, h3 {
 
 /* Home page groups: Experience, Research, Projects. */
 .work-group { padding-block-end: 64px; scroll-margin-top: 104px; }
+#contact { scroll-margin-top: 88px; }
 .work-head {
   display: flex;
   flex-wrap: wrap;

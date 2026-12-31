@@ -1,5 +1,5 @@
 /* Teodor Tzvetkov - portfolio behaviour.
-   Three small things: scroll reveal, image lightbox, click-to-load video.
+   Four small things: scroll reveal, image lightbox, click-to-load video, copy email.
    Everything degrades to fully readable content with JS disabled. */
 
 (function () {
@@ -127,10 +127,51 @@
     });
   }
 
+  /* ---------- Copy email ----------
+     Email links do nothing on a machine with no mail app, so the address can
+     also be copied. The button stays hidden without JS. */
+
+  function initCopyEmail() {
+    var button = document.querySelector('[data-email]');
+    if (!button) return;
+
+    var label = button.textContent;
+    var timer;
+    button.hidden = false;
+    button.setAttribute('aria-live', 'polite');
+
+    function show(text) {
+      button.textContent = text;
+      clearTimeout(timer);
+      timer = setTimeout(function () { button.textContent = label; }, 2000);
+    }
+
+    function fallback() {
+      var field = document.createElement('textarea');
+      field.value = button.getAttribute('data-email');
+      field.style.position = 'fixed';
+      field.style.opacity = '0';
+      document.body.appendChild(field);
+      field.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(field);
+      button.focus();
+      show(ok ? 'Copied' : 'Copy failed');
+    }
+
+    button.addEventListener('click', function () {
+      if (!navigator.clipboard) { fallback(); return; }
+      navigator.clipboard.writeText(button.getAttribute('data-email'))
+        .then(function () { show('Copied'); }, fallback);
+    });
+  }
+
   function init() {
     initReveal();
     initLightbox();
     initVideos();
+    initCopyEmail();
   }
 
   if (document.readyState === 'loading') {
